@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DineRank</string>
+    <string name="select_sido">시/도 선택</string>
+    <string name="select_gusi">구/시 선택</string>
+    <string name="search_button">맛집 검색</string>
+    <string name="loading_message">맛집을 찾고 있어요...</string>
+    <string name="error_retry">다시 시도</string>
+    <string name="no_rating">정보 없음</string>
+    <string name="result_title">Top 5 맛집</string>
+    <string name="detail_title">상세보기</string>
+</resources>

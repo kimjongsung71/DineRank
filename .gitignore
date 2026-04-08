@@ -1,0 +1,18 @@
+# API 키 (절대 커밋하지 않음)
+DineRank/local.properties
+
+# Android 빌드 산출물
+DineRank/.gradle/
+DineRank/build/
+DineRank/app/build/
+DineRank/.idea/
+DineRank/**/*.iml
+
+# macOS
+.DS_Store
+
+# 임시 파일
+*.tmp
+
+# 인증 정보 파일
+git.txt
